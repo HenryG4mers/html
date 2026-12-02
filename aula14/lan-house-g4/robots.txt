@@ -4,4 +4,4 @@ Disallow: /admin/
 Disallow: /rascunhos/
 
 # Onde está o mapa do site
-Sitemap: https://henryg4mers.github.io/html/aula14/lan-house-g4/sitemap.xml
+Sitemap: https://henry-de-cerqueira-da-costa.netlify.app/aula14/lan-house-g4/sitemap.xml
